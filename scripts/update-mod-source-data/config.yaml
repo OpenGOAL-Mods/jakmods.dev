@@ -964,7 +964,7 @@ mods:
     url: "https://github.com/DaMaskV/Rainy-Precursor-Legacy"
     # release_date_override: "2026-09-08"
     display_name: "Rainy Precursor Legacy"
-    description: "A complete weather overhaul for Jak and Daxter: The Precursor Legacy. Features three customizable weather modes, dynamic rain and storm cycles, instant controller shortcuts, persistent settings, enhanced skies, lighting, fog and thunder, and improved indoor rain handling across six regions, including Rock Village."
+    description: "A weather overhaul for Jak and Daxter: The Precursor Legacy. Features Endless Rain, Dynamic Weather, Endless Storm and Dry Storm across nine supported regions, with cinematic rain, adjustable fog, enhanced skies, lightning and thunder, controller shortcuts, persistent settings and recolored environment textures."
     authors: ["DaMaskV"]
     tags: ["texture-replacement", "gameplay-mod"]
     website_url: "https://github.com/DaMaskV/Rainy-Precursor-Legacy/blob/main/README.md"
