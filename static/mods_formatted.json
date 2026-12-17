@@ -39,8 +39,8 @@
             "macos": null
           },
           "assetDownloadCounts": {
-            "windows": 4,
-            "linux": 1,
+            "windows": 5,
+            "linux": 2,
             "macos": 0
           }
         },
@@ -1378,7 +1378,7 @@
           "assetDownloadCounts": {
             "windows": 172,
             "linux": 12,
-            "macos": 13
+            "macos": 16
           }
         },
         {
@@ -2683,7 +2683,7 @@
           "assetDownloadCounts": {
             "windows": 1686,
             "linux": 279,
-            "macos": 51
+            "macos": 54
           }
         },
         {
@@ -3310,7 +3310,7 @@
             "macos": "https://github.com/mfOliveira19/GordonAndDaxter-Mod/releases/download/v1.0.6/macos-intel-v1.0.6.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 842,
+            "windows": 843,
             "linux": 148,
             "macos": 17
           }
@@ -3911,7 +3911,7 @@
             "macos": "https://github.com/ArchipelaGOAL/ArchipelaGOAL/releases/download/v0.5.9/macos-intel-v0.5.9.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 1685,
+            "windows": 1689,
             "linux": 177,
             "macos": 24
           }
@@ -5989,7 +5989,7 @@
             "macos": null
           },
           "assetDownloadCounts": {
-            "windows": 960,
+            "windows": 961,
             "linux": 223,
             "macos": 0
           }
@@ -8849,7 +8849,7 @@
             "macos": "https://github.com/CraiyDev/Better-Dark-Jak/releases/download/v0.0.2/macos-intel-v0.0.2.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 2383,
+            "windows": 2384,
             "linux": 436,
             "macos": 40
           }
@@ -9052,7 +9052,7 @@
           },
           "assetDownloadCounts": {
             "windows": 43,
-            "linux": 4,
+            "linux": 5,
             "macos": 1
           }
         },
@@ -9254,7 +9254,7 @@
             "macos": null
           },
           "assetDownloadCounts": {
-            "windows": 2,
+            "windows": 3,
             "linux": 1,
             "macos": 0
           }
@@ -11694,7 +11694,7 @@
             "macos": "https://github.com/Jak-3-Modifer/Jak-3-ReBalanced/releases/download/v0.1.0-beta.28/macos-intel-v0.1.0-beta.28.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 20,
+            "windows": 23,
             "linux": 1,
             "macos": 1
           }
@@ -12355,8 +12355,8 @@
             "macos": null
           },
           "assetDownloadCounts": {
-            "windows": 4981,
-            "linux": 738,
+            "windows": 4983,
+            "linux": 739,
             "macos": 0
           }
         },
@@ -13171,7 +13171,7 @@
             "macos": "https://github.com/Cuttlefishthesage/ErodedCoast/releases/download/v5.0.3/macos-intel-v5.0.3.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 2166,
+            "windows": 2167,
             "linux": 351,
             "macos": 76
           }
@@ -13279,7 +13279,7 @@
           },
           "assetDownloadCounts": {
             "windows": 1034,
-            "linux": 145,
+            "linux": 146,
             "macos": 35
           }
         },
@@ -13856,7 +13856,7 @@
             "macos": "https://github.com/cjsilva-dev/jak3-true-flight/releases/download/v0.6.1/macos-intel-v0.6.1.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 39,
+            "windows": 40,
             "linux": 7,
             "macos": 2
           }
@@ -14092,7 +14092,7 @@
             "macos": "https://github.com/himstan/Jak-And-Daxter-2-Multiplayer/releases/download/v0.5.0/macos-intel-v0.5.0.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 26,
+            "windows": 31,
             "linux": 3,
             "macos": 1
           }
@@ -14317,5 +14317,5 @@
     }
   },
   "texturePacks": {},
-  "lastUpdated": "2026-12-17T03:28:05.122Z"
+  "lastUpdated": "2026-12-17T10:28:17.130Z"
 }
