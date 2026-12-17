@@ -22,6 +22,29 @@
       ],
       "versions": [
         {
+          "version": "0.6.1",
+          "publishedDate": "2026-12-16T23:48:23Z",
+          "supportedGames": [
+            "jak1",
+            "jak2",
+            "jak3"
+          ],
+          "settings": {
+            "decompConfigOverride": "",
+            "shareVanillaSaves": false
+          },
+          "assets": {
+            "windows": "https://github.com/OpenGOAL-Mods/OG-Speedrun-Practice/releases/download/v0.6.1/windows-v0.6.1.zip",
+            "linux": "https://github.com/OpenGOAL-Mods/OG-Speedrun-Practice/releases/download/v0.6.1/linux-v0.6.1.tar.gz",
+            "macos": null
+          },
+          "assetDownloadCounts": {
+            "windows": 0,
+            "linux": 0,
+            "macos": 0
+          }
+        },
+        {
           "version": "0.5.9",
           "publishedDate": "2026-11-18T03:53:32Z",
           "supportedGames": [
@@ -4293,7 +4316,7 @@
             "macos": "https://github.com/narramoment/ArchipelaGOAL-II/releases/download/v1.3.4/macos-intel-v1.3.4.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 45,
+            "windows": 47,
             "linux": 2,
             "macos": 2
           }
@@ -9215,6 +9238,28 @@
       ],
       "versions": [
         {
+          "version": "0.1.22",
+          "publishedDate": "2026-12-16T23:52:09Z",
+          "supportedGames": [
+            "jak2",
+            "jak3"
+          ],
+          "settings": {
+            "decompConfigOverride": "",
+            "shareVanillaSaves": false
+          },
+          "assets": {
+            "windows": "https://github.com/OpenGOAL-Mods/OG-ILs/releases/download/v0.1.22/windows-v0.1.22.zip",
+            "linux": "https://github.com/OpenGOAL-Mods/OG-ILs/releases/download/v0.1.22/linux-v0.1.22.tar.gz",
+            "macos": null
+          },
+          "assetDownloadCounts": {
+            "windows": 0,
+            "linux": 0,
+            "macos": 0
+          }
+        },
+        {
           "version": "0.1.20",
           "publishedDate": "2026-10-01T01:35:53Z",
           "supportedGames": [
@@ -11649,7 +11694,7 @@
             "macos": "https://github.com/Jak-3-Modifer/Jak-3-ReBalanced/releases/download/v0.1.0-beta.28/macos-intel-v0.1.0-beta.28.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 15,
+            "windows": 16,
             "linux": 1,
             "macos": 1
           }
@@ -12974,7 +13019,7 @@
             "macos": "https://github.com/Cuttlefishthesage/OG-Mod-Base-Glacier/releases/download/v1.0.9/macos-intel-v1.0.9.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 1404,
+            "windows": 1405,
             "linux": 214,
             "macos": 64
           }
@@ -14272,5 +14317,5 @@
     }
   },
   "texturePacks": {},
-  "lastUpdated": "2026-12-16T23:23:29.674Z"
+  "lastUpdated": "2026-12-17T00:05:05.889Z"
 }
