@@ -1679,7 +1679,7 @@
             "macos": "https://github.com/Hat-Kid/og-j1-board/releases/download/v0.0.6/macos-intel-v0.0.6.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 961,
+            "windows": 963,
             "linux": 162,
             "macos": 27
           }
@@ -3310,7 +3310,7 @@
             "macos": "https://github.com/mfOliveira19/GordonAndDaxter-Mod/releases/download/v1.0.6/macos-intel-v1.0.6.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 844,
+            "windows": 847,
             "linux": 149,
             "macos": 17
           }
@@ -3864,7 +3864,7 @@
             "macos": null
           },
           "assetDownloadCounts": {
-            "windows": 1610,
+            "windows": 1611,
             "linux": 0,
             "macos": 0
           }
@@ -3911,8 +3911,8 @@
             "macos": "https://github.com/ArchipelaGOAL/ArchipelaGOAL/releases/download/v0.5.9/macos-intel-v0.5.9.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 1693,
-            "linux": 177,
+            "windows": 1696,
+            "linux": 178,
             "macos": 24
           }
         },
@@ -4317,7 +4317,7 @@
           },
           "assetDownloadCounts": {
             "windows": 49,
-            "linux": 2,
+            "linux": 3,
             "macos": 2
           }
         },
@@ -4807,7 +4807,7 @@
           },
           "assetDownloadCounts": {
             "windows": 114,
-            "linux": 5,
+            "linux": 6,
             "macos": 1
           }
         },
@@ -4827,7 +4827,7 @@
             "macos": "https://github.com/Blake645/ArchipelaGOAL-3/releases/download/v3.1.1/macos-intel-v3.1.1.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 232,
+            "windows": 234,
             "linux": 11,
             "macos": 2
           }
@@ -6987,8 +6987,8 @@
             "macos": "https://github.com/OpenGOAL-Mods/OG-Daxter2/releases/download/v1.1.2/macos-intel-v1.1.2.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 1019,
-            "linux": 173,
+            "windows": 1021,
+            "linux": 174,
             "macos": 14
           }
         },
@@ -7260,7 +7260,7 @@
             "macos": "https://github.com/RealOfficialKraken/updated-HeroModePlus/releases/download/v1.0.1/macos-intel-v1.0.1.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 967,
+            "windows": 971,
             "linux": 130,
             "macos": 7
           }
@@ -8721,7 +8721,7 @@
           },
           "assetDownloadCounts": {
             "windows": 833,
-            "linux": 124,
+            "linux": 125,
             "macos": 20
           }
         },
@@ -8849,7 +8849,7 @@
             "macos": "https://github.com/CraiyDev/Better-Dark-Jak/releases/download/v0.0.2/macos-intel-v0.0.2.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 2387,
+            "windows": 2389,
             "linux": 436,
             "macos": 40
           }
@@ -10847,7 +10847,7 @@
             "macos": "https://github.com/MikeGamePro/OG-Complicated/releases/download/v1.8.5/macos-intel-v1.8.5.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 23,
+            "windows": 25,
             "linux": 5,
             "macos": 1
           }
@@ -12355,8 +12355,8 @@
             "macos": null
           },
           "assetDownloadCounts": {
-            "windows": 4983,
-            "linux": 739,
+            "windows": 4985,
+            "linux": 740,
             "macos": 0
           }
         },
@@ -12549,7 +12549,7 @@
             "macos": null
           },
           "assetDownloadCounts": {
-            "windows": 764,
+            "windows": 765,
             "linux": 111,
             "macos": 0
           }
@@ -13105,7 +13105,7 @@
             "macos": "https://github.com/Cuttlefishthesage/BrumeVillage/releases/download/v1.0.3/macos-intel-v1.0.3.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 3690,
+            "windows": 3691,
             "linux": 582,
             "macos": 111
           }
@@ -13171,7 +13171,7 @@
             "macos": "https://github.com/Cuttlefishthesage/ErodedCoast/releases/download/v5.0.3/macos-intel-v5.0.3.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 2167,
+            "windows": 2168,
             "linux": 351,
             "macos": 76
           }
@@ -13856,7 +13856,7 @@
             "macos": "https://github.com/cjsilva-dev/jak3-true-flight/releases/download/v0.6.1/macos-intel-v0.6.1.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 40,
+            "windows": 43,
             "linux": 8,
             "macos": 2
           }
@@ -14092,7 +14092,7 @@
             "macos": "https://github.com/himstan/Jak-And-Daxter-2-Multiplayer/releases/download/v0.5.0/macos-intel-v0.5.0.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 41,
+            "windows": 43,
             "linux": 3,
             "macos": 1
           }
@@ -14317,5 +14317,5 @@
     }
   },
   "texturePacks": {},
-  "lastUpdated": "2026-12-18T00:27:12.721Z"
+  "lastUpdated": "2026-12-18T05:49:21.795Z"
 }
