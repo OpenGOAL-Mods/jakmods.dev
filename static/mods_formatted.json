@@ -39,7 +39,7 @@
             "macos": null
           },
           "assetDownloadCounts": {
-            "windows": 9,
+            "windows": 10,
             "linux": 2,
             "macos": 0
           }
@@ -2682,7 +2682,7 @@
           },
           "assetDownloadCounts": {
             "windows": 1686,
-            "linux": 279,
+            "linux": 280,
             "macos": 54
           }
         },
@@ -3310,7 +3310,7 @@
             "macos": "https://github.com/mfOliveira19/GordonAndDaxter-Mod/releases/download/v1.0.6/macos-intel-v1.0.6.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 843,
+            "windows": 844,
             "linux": 149,
             "macos": 17
           }
@@ -3911,7 +3911,7 @@
             "macos": "https://github.com/ArchipelaGOAL/ArchipelaGOAL/releases/download/v0.5.9/macos-intel-v0.5.9.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 1691,
+            "windows": 1693,
             "linux": 177,
             "macos": 24
           }
@@ -7474,7 +7474,7 @@
             "macos": "https://github.com/RealOfficialKraken/pre-release--Jak3HMPlus/releases/download/v1.0.2/macos-intel-v1.0.2.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 1469,
+            "windows": 1472,
             "linux": 210,
             "macos": 21
           }
@@ -8849,7 +8849,7 @@
             "macos": "https://github.com/CraiyDev/Better-Dark-Jak/releases/download/v0.0.2/macos-intel-v0.0.2.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 2386,
+            "windows": 2387,
             "linux": 436,
             "macos": 40
           }
@@ -13857,7 +13857,7 @@
           },
           "assetDownloadCounts": {
             "windows": 40,
-            "linux": 7,
+            "linux": 8,
             "macos": 2
           }
         },
@@ -14092,7 +14092,7 @@
             "macos": "https://github.com/himstan/Jak-And-Daxter-2-Multiplayer/releases/download/v0.5.0/macos-intel-v0.5.0.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 40,
+            "windows": 41,
             "linux": 3,
             "macos": 1
           }
@@ -14317,5 +14317,5 @@
     }
   },
   "texturePacks": {},
-  "lastUpdated": "2026-12-17T21:02:50.022Z"
+  "lastUpdated": "2026-12-18T00:27:12.721Z"
 }
