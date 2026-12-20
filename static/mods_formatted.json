@@ -3934,7 +3934,7 @@
             "macos": "https://github.com/ArchipelaGOAL/ArchipelaGOAL/releases/download/v0.5.9/macos-intel-v0.5.9.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 1742,
+            "windows": 1743,
             "linux": 182,
             "macos": 24
           }
@@ -4339,7 +4339,7 @@
             "macos": "https://github.com/narramoment/ArchipelaGOAL-II/releases/download/v1.3.4/macos-intel-v1.3.4.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 82,
+            "windows": 83,
             "linux": 5,
             "macos": 2
           }
@@ -4829,7 +4829,7 @@
             "macos": "https://github.com/Blake645/ArchipelaGOAL-3/releases/download/v3.2.0/macos-intel-v3.4.0.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 131,
+            "windows": 134,
             "linux": 7,
             "macos": 1
           }
@@ -6978,6 +6978,114 @@
       },
       "externalLink": null
     },
+    "yosemite-reborn": {
+      "displayName": "Yosemite Reborn",
+      "description": "Welcome to Yosemite, reborn! A fan made reimagining of the mythical level. Seamlessly connected to the Volcanic Crater, this area features 6 new powercells to collect (including brand new tasks), 150 orbs to find, new voicelines added and enemies that never made it past the concept stage brought to life!",
+      "authors": [
+        "Cuttlefish"
+      ],
+      "tags": [
+        "custom-level",
+        "gameplay-mod"
+      ],
+      "supportedGames": [
+        "jak1"
+      ],
+      "versions": [
+        {
+          "version": "7.1.1",
+          "publishedDate": "2026-12-20T00:29:38Z",
+          "supportedGames": [
+            "jak1"
+          ],
+          "settings": {
+            "decompConfigOverride": "",
+            "shareVanillaSaves": false
+          },
+          "assets": {
+            "windows": "https://github.com/Cuttlefishthesage/yosemite/releases/download/v7.1.1/windows-v7.1.1.zip",
+            "linux": "https://github.com/Cuttlefishthesage/yosemite/releases/download/v7.1.1/linux-v7.1.1.tar.gz",
+            "macos": null
+          },
+          "assetDownloadCounts": {
+            "windows": 4,
+            "linux": 2,
+            "macos": 0
+          }
+        },
+        {
+          "version": "7.1.0",
+          "publishedDate": "2026-12-18T16:22:20Z",
+          "supportedGames": [
+            "jak1"
+          ],
+          "settings": {
+            "decompConfigOverride": "",
+            "shareVanillaSaves": false
+          },
+          "assets": {
+            "windows": "https://github.com/Cuttlefishthesage/yosemite/releases/download/v7.1.0/windows-v7.1.0.zip",
+            "linux": "https://github.com/Cuttlefishthesage/yosemite/releases/download/v7.1.0/linux-v7.1.0.tar.gz",
+            "macos": null
+          },
+          "assetDownloadCounts": {
+            "windows": 1,
+            "linux": 1,
+            "macos": 0
+          }
+        },
+        {
+          "version": "7.0.1",
+          "publishedDate": "2026-12-18T11:00:43Z",
+          "supportedGames": [
+            "jak1"
+          ],
+          "settings": {
+            "decompConfigOverride": "",
+            "shareVanillaSaves": false
+          },
+          "assets": {
+            "windows": "https://github.com/Cuttlefishthesage/yosemite/releases/download/v7.0.1/windows-v7.0.1.zip",
+            "linux": "https://github.com/Cuttlefishthesage/yosemite/releases/download/v7.0.1/linux-v7.0.1.tar.gz",
+            "macos": null
+          },
+          "assetDownloadCounts": {
+            "windows": 2,
+            "linux": 2,
+            "macos": 0
+          }
+        },
+        {
+          "version": "7.0.0",
+          "publishedDate": "2026-12-17T17:08:50Z",
+          "supportedGames": [
+            "jak1"
+          ],
+          "settings": {
+            "decompConfigOverride": "",
+            "shareVanillaSaves": false
+          },
+          "assets": {
+            "windows": "https://github.com/Cuttlefishthesage/yosemite/releases/download/v7.0.0/windows-v7.0.0.zip",
+            "linux": "https://github.com/Cuttlefishthesage/yosemite/releases/download/v7.0.0/linux-v7.0.0.tar.gz",
+            "macos": null
+          },
+          "assetDownloadCounts": {
+            "windows": 6,
+            "linux": 2,
+            "macos": 0
+          }
+        }
+      ],
+      "coverArtUrl": "https://raw.githubusercontent.com/Cuttlefishthesage/yosemite/refs/heads/main/YosemiteRebornbackground.png",
+      "thumbnailArtUrl": "https://raw.githubusercontent.com/Cuttlefishthesage/yosemite/refs/heads/main/YosemiteThumbnail.png",
+      "perGameConfig": {
+        "jak1": {
+          "releaseDate": "2026-12-17T17:08:50Z"
+        }
+      },
+      "externalLink": null
+    },
     "daxter-2": {
       "displayName": "Daxter II / Daxter 3",
       "description": "Daxter finally gets his sequel!",
@@ -7010,7 +7118,7 @@
             "macos": "https://github.com/OpenGOAL-Mods/OG-Daxter2/releases/download/v1.1.2/macos-intel-v1.1.2.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 1030,
+            "windows": 1032,
             "linux": 175,
             "macos": 14
           }
@@ -7497,7 +7605,7 @@
             "macos": "https://github.com/RealOfficialKraken/pre-release--Jak3HMPlus/releases/download/v1.0.2/macos-intel-v1.0.2.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 1491,
+            "windows": 1492,
             "linux": 212,
             "macos": 21
           }
@@ -14340,5 +14448,5 @@
     }
   },
   "texturePacks": {},
-  "lastUpdated": "2026-12-20T16:03:08.805Z"
+  "lastUpdated": "2026-12-20T16:40:18.370Z"
 }
