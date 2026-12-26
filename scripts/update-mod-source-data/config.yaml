@@ -52,7 +52,11 @@ mods:
         release_date_override: "2024-06-28"
         cover_art_url: "https://raw.githubusercontent.com/OpenGOAL-Mods/OG-Speedrun-Practice/main/ModImage3.jpg"
         thumbnail_art_url: "https://raw.githubusercontent.com/OpenGOAL-Mods/jakmods.dev/main/ModImages/Speedrun3Small.png"
-
+      jakx:
+        release_date_override: "2026-12-26"
+        cover_art_url: "https://raw.githubusercontent.com/OpenGOAL-Mods/OG-Speedrun-Practice/main/ModImage3.jpg"
+        thumbnail_art_url: "https://raw.githubusercontent.com/OpenGOAL-Mods/jakmods.dev/main/ModImages/Speedrun3Small.png"
+        
   checkpoint-randomizer:
     repo_owner: "OpenGOAL-Mods"
     repo_name: "OG-Randomizer"
